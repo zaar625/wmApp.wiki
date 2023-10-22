@@ -8,6 +8,7 @@
 1. 파이어베이스의 ```Authentication``` 이용하여 나의 정보를 수정 구현.
  - 수정 가능한 항목은 네임 및 전화번호로 제한
 
+***
 
 ## 2. 근태수정 상세
 <img src='https://github.com/zaar625/wmApp/assets/69461545/2ad57ac5-0663-4dcf-92b0-cf795fcbbb8e' width=190px height='380px'/>
@@ -19,7 +20,19 @@
 4. 근태수정 취소 기능
 5. 취소 완료시 toast 팝업으로 안내
 
-## 3.푸쉬알림
+***
+
+## 3. 테마변경
+<img src='https://github.com/zaar625/wmApp/assets/69461545/8c9f18de-57b3-4a17-b845-0908806be40b' width=190px height='380px'/>
+
+#### 구성
+1. 부자연스러운 테마변환을 애니메이션을 통한 개선
+2. 다크모드, 라이트모드, 시스템설정 모드 구현
+3. 앱 재시작시 ```ascync storage```를 활용하여 사용자가 등록한 모드로 나타날 수 있도록함.
+4. 스플래쉬 화면 또한 배경테마가 변경될 수 있도록함.
+***
+
+## 4.푸쉬알림
 <img src='https://github.com/zaar625/wmApp/assets/69461545/9cb7270e-4ba4-45cb-8641-6dc031b26252' width=190px height='380px'/>
 
 >현재 테스트중인 기기에 녹화가 지원되지 않아 화질이 좋지 않은점 양해부탁드립니다. 
