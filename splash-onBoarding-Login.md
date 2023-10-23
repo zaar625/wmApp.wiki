@@ -3,7 +3,7 @@
 |----|----|
 |<img src='https://github.com/zaar625/wmApp/assets/69461545/d574c31a-ecd0-4e85-9ab6-3ce4975e5387' width=190px height='380px'/>|<img src='https://github.com/zaar625/wmApp/assets/69461545/5b40bd8d-3066-411b-a3d2-e309a56f8b71' width=190px height='380px'/>
 
-#### 구현기능
+#### 기능
 
 - [x] FlatList를 활용한 캐러셀 기능
 - [x] 온보딩 내 인디케이터
