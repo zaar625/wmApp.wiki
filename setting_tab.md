@@ -29,7 +29,7 @@
 - [x] 다크모드, 라이트모드, 시스템설정 모드 구현
 - [x] ㄴ앱 재시작시 ```ascync storage```를 활용하여 사용자가 등록한 모드로 나타날 수 있도록함.
 - [x] 스플래쉬 화면 또한 배경테마가 변경될 수 있도록함.
-***
+
 
 ## 4.푸쉬알림
 <img src='https://github.com/zaar625/wmApp/assets/69461545/9cb7270e-4ba4-45cb-8641-6dc031b26252' width=190px height='380px'/>
